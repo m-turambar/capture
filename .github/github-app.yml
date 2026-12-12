@@ -1,0 +1,3 @@
+scripts:
+  - name: Run tool
+    command: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/run-tool.ps1
